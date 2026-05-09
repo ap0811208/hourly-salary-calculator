@@ -1,0 +1,32 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2b45"/>
+      <stop offset="100%" stop-color="#1a2332"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="6" fill="url(#accent)"/>
+
+  <!-- decorative background circles -->
+  <circle cx="1050" cy="150" r="320" fill="#1e4a6e" opacity="0.15"/>
+  <circle cx="1100" cy="550" r="240" fill="#1e4a6e" opacity="0.1"/>
+  <circle cx="100" cy="580" r="180" fill="#1e4a6e" opacity="0.08"/>
+
+  <!-- dollar icon -->
+  <text x="80" y="280" font-family="system-ui, sans-serif" font-size="140" font-weight="800" fill="#fcd34d">$</text>
+
+  <!-- main title -->
+  <text x="80" y="380" font-family="system-ui, sans-serif" font-size="72" font-weight="800" fill="#ffffff" letter-spacing="-1">Hourly Salary</text>
+  <text x="80" y="460" font-family="system-ui, sans-serif" font-size="72" font-weight="800" fill="#60a5fa" letter-spacing="-1">Calculator</text>
+
+  <!-- tagline -->
+  <text x="80" y="540" font-family="system-ui, sans-serif" font-size="26" fill="#94a3b8">Real-time earnings tracker &amp; wage converter — 100% free</text>
+
+  <!-- bottom right domain -->
+  <text x="1120" y="610" font-family="system-ui, sans-serif" font-size="16" fill="#64748b" text-anchor="end">hourlysalary.org</text>
+</svg>
